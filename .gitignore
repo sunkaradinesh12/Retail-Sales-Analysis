@@ -1,5 +1,5 @@
 Data/raw/
-Data/processed/
+Data/processed/*.csv
 __pycache__/
 .ipynb_checkpoints/
 *.pyc

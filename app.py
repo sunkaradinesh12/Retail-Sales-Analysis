@@ -111,7 +111,7 @@ hr {
 def load_data():
 
     data = pd.read_csv(
-        "Data/processed/cleaned_retail.csv",
+        "Data/processed/cleaned_retail.csv.gz",
         parse_dates=["InvoiceDate"],
         low_memory=False
     )
